@@ -21,4 +21,4 @@ Output: satu edit `u v` per baris. Jika edge ada di input berarti dihapus, jika 
 ## Batasan
 - `exact.py` hanya praktis untuk graf kecil atau komponen kecil (kira-kira puluhan vertex).
 - `heuristic.py` tidak menjamin optimal.
-- Dataset di sini sintetis. Instance resmi ada di https://pacechallenge.org/2021/
+- Dataset di sini bisa bersifat sintetis. Hanya beberapa Instance resmi yang di ambil dari https://pacechallenge.org/2021/ untuk ujicoba hasil edit
