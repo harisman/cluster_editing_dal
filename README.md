@@ -9,8 +9,8 @@ Python 3.8+ (centang "Add Python to PATH" saat instalasi). Tidak perlu library t
 ## Cara pakai
 Klik dua kali `run.bat`, atau lewat Command Prompt / PowerShell:
 
-    python exact.py dataset\exact001.gr -o edits.txt
-    python heuristic.py dataset\heur001.gr --time-limit 100 -o edits.txt
+    python exact.py dataset\exact\exact001.gr -o edits.txt
+    python heuristic.py dataset\heuristic\heur001.gr --time-limit 100 -o edits.txt
     python test_solver.py
     python generate_dataset.py
 
